@@ -78,7 +78,7 @@ Everything comes from the free [deps.dev API](https://docs.deps.dev). The script
 ## 🚀 Run it yourself
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/scorecard-dependency-mini-analysis
+git clone https://github.com/CephasCoots-12/scorecard-dependency-mini-analysis
 cd scorecard-dependency-mini-analysis
 python3 check_deps.py
 ```
